@@ -1,0 +1,2 @@
+-- Initial PostgreSQL schema for the Formula 1 Analytics Engineering Pipeline.
+-- Tables will be implemented after the extraction and transformation layer is defined.

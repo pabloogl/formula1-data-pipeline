@@ -1,0 +1,2 @@
+-- Optional PostgreSQL initialization script.
+-- The main schema will be managed from sql/schema.sql during version 1.

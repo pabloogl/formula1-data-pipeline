@@ -1,0 +1,2 @@
+-- Analytical SQL queries for the Formula 1 Analytics Engineering Pipeline.
+-- Queries will be added after the first PostgreSQL tables are created.

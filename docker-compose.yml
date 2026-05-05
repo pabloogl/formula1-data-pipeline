@@ -1,0 +1,16 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: f1_postgres
+    environment:
+      POSTGRES_DB: f1_analytics
+      POSTGRES_USER: f1_user
+      POSTGRES_PASSWORD: f1_password
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./docker/init.sql:/docker-entrypoint-initdb.d/init.sql
+
+volumes:
+  postgres_data:
